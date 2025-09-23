@@ -58,9 +58,9 @@ python main.py
 # 14. ADD, COMMIT, AND PUSH CHANGES TO GITHUB
 git add .
 git commit -m "Finished assignment/feature"
-git push origin main           # or your branch
+git push origin master        # or your branch
 
-# 15. SUBMIT your repository link as requested by your instructor!
+# 15. SUBMIT the repository link as requested by instructor!
 
 # -- Notes --
 # - You only need SSH key setup and Docker installation ONCE per machine.
